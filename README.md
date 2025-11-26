@@ -1,4 +1,4 @@
-AI Content Moderation Workflow (Beginner-Friendly Explanation)
+AI Content Moderation Workflow 
 
 This project is a simple and practical demonstration of how an AI Agent, n8n workflow automation, Docker, and a PostgreSQL database can work together to automatically moderate user-generated content.
 
